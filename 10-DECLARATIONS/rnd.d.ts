@@ -1,0 +1,1 @@
+export function randomNumber(start: number, end: number): number
