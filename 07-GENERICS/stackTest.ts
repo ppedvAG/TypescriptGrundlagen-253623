@@ -12,3 +12,11 @@ console.log(stack.peek());
 while(stack.length > 0) {
     console.log(stack.pop())
 }
+
+let anyStack = new Stack<any>([1, true, "hello", {}])
+console.log(anyStack.peek());
+
+
+while(anyStack.length > 0) {
+    console.log(anyStack.pop())
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>TS Wetter Demo</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    body { font-family: sans-serif; margin: 2rem; }
+    input, button { font-size: 1.1rem; }
+    #result { margin-top: 1rem; }
+    #map { height: 400px; margin-top: 1rem; }
+    .input-group { margin-bottom: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="input-group">
+    <label>
+      Stadt:
+      <input id="city" value="Berlin">
+    </label>
+    <button id="btn">Wetter per Stadt</button>
+  </div>
+
+  <div class="input-group">
+    <label>
+      Koordinaten:
+      <input id="coordinates" readonly>
+    </label>
+    <button id="coordBtn">Wetter per Koordinaten</button>
+  </div>
+
+  <div id="map"></div>
+  <div id="result"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="./dist/main.js"></script>
+</body>
+</html>

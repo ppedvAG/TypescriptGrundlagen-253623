@@ -1,8 +1,5 @@
 "use strict";
 class Studie {
-    constructor(id) {
-        this._id = id;
-    }
     get id() {
         return this._id;
     }
@@ -11,6 +8,9 @@ class Studie {
     }
     changeId(newId) {
         this._id = newId;
+    }
+    constructor(id) {
+        this._id = id;
     }
 }
 class OtherStudie extends Studie {

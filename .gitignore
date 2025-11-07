@@ -418,4 +418,5 @@ FodyWeavers.xsd
 *.msp
 
 SLIDES/*
+.dist/
 *.zip
